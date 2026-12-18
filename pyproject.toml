@@ -1,0 +1,6 @@
+[project]
+name = "swlm-lab"
+version = "0.1.0"
+description = "Toy simulation of scale-weighted Lloyd-Max (SW-LM) activation codebooks for low-bit LLM quantization"
+requires-python = ">=3.10"
+dependencies = ["numpy"]
